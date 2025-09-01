@@ -1,0 +1,9 @@
+h1 Users List
+a(href="/add") Add New User
+ul
+  each user in users
+    li
+      strong Name: 
+      | #{user.name}  
+      strong Surname: 
+      | #{user.surname}
