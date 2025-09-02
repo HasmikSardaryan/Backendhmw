@@ -1,0 +1,13 @@
+h1 Add New User
+form(action="/add" method="POST")
+  div
+    label(for="name") Name:
+    input(type="text" name="name" required)
+  
+  div
+    label(for="surname") Surname:
+    input(type="text" name="surname" required)
+  
+  button(type="submit") Add User
+
+a(href="/") Back to Users List
